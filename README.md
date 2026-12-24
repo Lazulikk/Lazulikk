@@ -28,11 +28,11 @@ Desenvolvo interfaces com **React e TypeScript**, APIs com **Python e FastAPI** 
 
 ### Trabalhos em destaque
 
-**[Starting From Zero](https://github.com/Lazulikk/Starting-From-Zero) &nbsp;·&nbsp; RPG de ação 3D**
+**Starting From Zero &nbsp;·&nbsp; RPG de ação 3D**
 
 Organizo o desenvolvimento de combate, movimentação e ambientes em frentes paralelas. Uso ambientes de teste isolados para revisar animações, efeitos e controles antes de integrar cada mudança ao jogo.
 
-**[Zenless Zone Blox](https://github.com/Lazulikk/Zenless-Zone-Blox) &nbsp;·&nbsp; Sistemas de combate**
+**Zenless Zone Blox &nbsp;·&nbsp; Sistemas de combate**
 
 Estudo como a duração de cada ataque afeta a resposta dos controles. Trabalho com janelas de acerto e esquiva em quadros a 60 fps, previsão no cliente e validação no servidor.
 
